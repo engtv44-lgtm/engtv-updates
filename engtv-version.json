@@ -1,0 +1,7 @@
+{
+  "versionCode": 82,
+  "versionName": "1.48",
+  "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
+  "apkSizeBytes": 11264719,
+  "notes": "v1.48: Kategoride secim yapinca kanal listesi ilk denemede degisiyor. Onceki surumde kategori istegi kendi kendini iptal ediyordu; duzeltildi. TV: 1. SOL kanallar, 2. SOL kategoriler, OK kategori yukler, SAG kanallar, SOL kapatir. Telefon: \"Kategoriler >\" dugmesi."
+}
