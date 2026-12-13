@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "1.52",
+  "versionCode": 87,
+  "versionName": "1.53",
   "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
-  "apkSizeBytes": 11264725,
-  "notes": "v1.52: İki panel kurunca uygulama çökmüyor; aynı numaralı kategoriler artık paneller arasında karışmıyor."
+  "apkSizeBytes": 11264718,
+  "notes": "v1.53: Yoğun panelde (HTTP 512) uygulama daha uzun bekleyip 4 kez deniyor; bir kanalı favorileyince aynı kanalın UHD/HD kopyası artık kendiliğinden favori olmuyor."
 }
