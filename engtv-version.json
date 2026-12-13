@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "1.49",
+  "versionCode": 85,
+  "versionName": "1.51",
   "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
-  "apkSizeBytes": 11264722,
-  "notes": "v1.49: Guncelleme kontrolu ve APK indirme artik iki adresli: once iptv.engtv.org, olmazsa GitHub aynasi (github.com/engtv44-lgtm/engtv-updates). Site kapali olsa da yeni surum bildirimi ve indirme calisir."
+  "apkSizeBytes": 11264719,
+  "notes": "v1.51: Telefon ve tablet yatay baslar; kanal izlerken ana sayfaya donunce de yatay kalir (eskiden dikeye donuyordu)."
 }
