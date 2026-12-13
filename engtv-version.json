@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "1.51",
+  "versionCode": 86,
+  "versionName": "1.52",
   "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
-  "apkSizeBytes": 11264719,
-  "notes": "v1.51: Telefon ve tablet yatay baslar; kanal izlerken ana sayfaya donunce de yatay kalir (eskiden dikeye donuyordu)."
+  "apkSizeBytes": 11264725,
+  "notes": "v1.52: İki panel kurunca uygulama çökmüyor; aynı numaralı kategoriler artık paneller arasında karışmıyor."
 }
