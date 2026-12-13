@@ -1,7 +1,7 @@
 {
-  "versionCode": 82,
-  "versionName": "1.48",
+  "versionCode": 83,
+  "versionName": "1.49",
   "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
-  "apkSizeBytes": 11264719,
-  "notes": "v1.48: Kategoride secim yapinca kanal listesi ilk denemede degisiyor. Onceki surumde kategori istegi kendi kendini iptal ediyordu; duzeltildi. TV: 1. SOL kanallar, 2. SOL kategoriler, OK kategori yukler, SAG kanallar, SOL kapatir. Telefon: \"Kategoriler >\" dugmesi."
+  "apkSizeBytes": 11264722,
+  "notes": "v1.49: Guncelleme kontrolu ve APK indirme artik iki adresli: once iptv.engtv.org, olmazsa GitHub aynasi (github.com/engtv44-lgtm/engtv-updates). Site kapali olsa da yeni surum bildirimi ve indirme calisir."
 }
