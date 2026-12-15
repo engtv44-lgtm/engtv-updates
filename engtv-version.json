@@ -1,7 +1,6 @@
 {
-  "versionCode": 87,
-  "versionName": "1.53",
-  "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
-  "apkSizeBytes": 11264718,
-  "notes": "v1.53: Yoğun panelde (HTTP 512) uygulama daha uzun bekleyip 4 kez deniyor; bir kanalı favorileyince aynı kanalın UHD/HD kopyası artık kendiliğinden favori olmuyor."
+  "versionCode": 88,
+  "versionName": "1.54",
+  "apkUrl": "https://github.com/engtv44-lgtm/engtv-apk/releases/download/v1.54/engtv.apk",
+  "notes": "Ana sayfaya dönüşte canlı yayın durmuyor (mini oynatıcıda devam ediyor). Canlıda 2. OK kanal listesini kanalların üzerinde açar. Yönetim panelinden eklenen yedek / ücretsiz M3U listeleri (ör. ücretsiz ulusal kanallar) uygulamada ayrı kategori olarak görünür."
 }
