@@ -1,6 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "1.54",
-  "apkUrl": "https://github.com/engtv44-lgtm/engtv-apk/releases/download/v1.54/engtv.apk",
-  "notes": "Ana sayfaya dönüşte canlı yayın durmuyor (mini oynatıcıda devam ediyor). Canlıda 2. OK kanal listesini kanalların üzerinde açar. Yönetim panelinden eklenen yedek / ücretsiz M3U listeleri (ör. ücretsiz ulusal kanallar) uygulamada ayrı kategori olarak görünür."
+  "versionCode": 101,
+  "versionName": "1.67",
+  "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
+  "apkSizeBytes": 11297478,
+  "notes": "Yönetim panelinden (iptv.engtv.org/admin → Film / Dizi) eklenen MP4/M3U8 film ve diziler Film/Dizi bölümünde 'Özel İstek' kısminde kapak ve adlarıyla görünür; panelden silinen içerik TV'den de kalkar. Eşitleme uygulama açıkken kendiliğinden yapılır. Uygulamadan MP4/M3U8 ekleme kaldırıldı. Alt şeritte OK ile düğmeler çalışır, sol/sağ düğmeler arasında geçer; Sol ile kanal listesi ve kategoriler, Sağ ile Favoriler/Son izlenenler paneli açılır. Açılıştaki çökme giderildi."
 }
