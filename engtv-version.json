@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "1.68",
+  "versionCode": 103,
+  "versionName": "1.69",
   "apkUrl": "https://raw.githubusercontent.com/engtv44-lgtm/engtv-updates/main/engtv.apk",
-  "apkSizeBytes": 11358680,
-  "notes": "Yeni ENG TV logosu (uygulama simgesi ve TV banner). Diğer her şey 1.67 ile aynı: panelden eklenen film/diziler kapak ve adlarıyla görünür, silinince kalkar; alt şerit ve kumanda düzeltmeleri, çökme düzeltmesi."
+  "apkSizeBytes": 11358618,
+  "notes": "ENG TV 1.69 sunucu güncellemesi."
 }
